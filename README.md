@@ -110,7 +110,7 @@
 | :--- | :--- | :--- | :--- |
 | [FongMi/TV (内置源版)](https://github.com/FongMi/TV) | release | 171a41b... | 2026-01-13 04:34:53 |
 | [q215613905/TVBoxOS](https://github.com/q215613905/TVBoxOS) | main | 02f05c8... | 2026-12-14 16:57:12 |
-| [takagen99/Box](https://github.com/takagen99/Box) | main | 258a5fe... | 2026-12-13 16:33:37 |
+| [takagen99/Box](https://github.com/takagen99/Box) | main | 258a5fe... | 2026-12-14 17:03:08 |
 | [mlabalabala/box](https://github.com/mlabalabala/box) | main | c5dc2b9... | 2026-12-14 16:52:26 |
 
 *同步数据更新于: 2026-06-22 05:22:35*
